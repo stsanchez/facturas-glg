@@ -79,7 +79,7 @@ proglog==0.1.10
 protobuf==3.19.1
 psycopg2-binary==2.9.6
 pyad==0.6.0
-pyasn1==0.4.8
+pyasn1==0.6.5
 pyasn1_modules==0.4.1
 PyAutoGUI==0.9.53
 pycparser==2.21
