@@ -61,7 +61,7 @@ moviepy==1.0.3
 multidict==6.0.4
 mysql-connector-python==8.0.27
 numpy==1.24.2
-oauthlib==3.2.2
+oauthlib==4.0.1
 openai==0.27.0
 opencv-contrib-python==4.7.0.72
 opencv-python==4.7.0.72
