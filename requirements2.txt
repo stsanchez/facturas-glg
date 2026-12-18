@@ -52,7 +52,7 @@ imageio-ffmpeg==0.4.9
 iniconfig==2.0.0
 instabot==0.117.0
 itsdangerous==2.1.2
-Jinja2==3.1.2
+Jinja2==3.1.6
 lxml==4.9.2
 MarkupSafe==2.1.1
 mock==5.1.0
