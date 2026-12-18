@@ -267,7 +267,7 @@ soupsieve==2.3.2.post1
 SQLAlchemy==2.0.8
 sqlparse==0.4.2
 starlette==0.19.1
-svglib==1.5.1
+svglib==2.3.1
 tenacity==9.0.0
 tinycss2==1.2.1
 tomli==2.0.1
