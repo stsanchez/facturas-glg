@@ -265,7 +265,7 @@ sounddevice==0.4.4
 SoundFile==0.10.3.post1
 soupsieve==2.3.2.post1
 SQLAlchemy==2.0.8
-sqlparse==0.4.2
+sqlparse==0.6.0
 starlette==0.19.1
 svglib==1.5.1
 tenacity==9.0.0
