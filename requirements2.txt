@@ -263,7 +263,7 @@ six==1.16.0
 sniffio==1.2.0
 sounddevice==0.4.4
 SoundFile==0.10.3.post1
-soupsieve==2.3.2.post1
+soupsieve==4.0
 SQLAlchemy==2.0.8
 sqlparse==0.4.2
 starlette==0.19.1
