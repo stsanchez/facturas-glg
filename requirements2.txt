@@ -281,7 +281,7 @@ urllib3==1.26.12
 uvicorn==0.17.6
 virtualenv==20.10.0
 webencodings==0.5.1
-Werkzeug==2.2.3
+Werkzeug==3.1.9
 wikipedia==1.4.0
 winshell==0.6
 xhtml2pdf==0.2.11
