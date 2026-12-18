@@ -279,7 +279,7 @@ tzlocal==4.3
 uritools==4.0.1
 urllib3==1.26.12
 uvicorn==0.17.6
-virtualenv==20.10.0
+virtualenv==21.14.13
 webencodings==0.5.1
 Werkzeug==2.2.3
 wikipedia==1.4.0
