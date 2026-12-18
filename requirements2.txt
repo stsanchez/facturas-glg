@@ -83,7 +83,7 @@ pyasn1==0.4.8
 pyasn1_modules==0.4.1
 PyAutoGUI==0.9.53
 pycparser==2.21
-pydantic==1.9.0
+pydantic==1.10.13
 PyGetWindow==0.0.9
 pyHanko==0.18.1
 pyhanko-certvalidator==0.22.0
