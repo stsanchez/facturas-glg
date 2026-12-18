@@ -88,7 +88,7 @@ PyGetWindow==0.0.9
 pyHanko==0.18.1
 pyhanko-certvalidator==0.22.0
 PyJWT==2.8.0
-pymongo==4.3.3
+pymongo==4.18.3
 PyMsgBox==1.0.9
 pyobjc==8.5
 pyobjc-core==8.5
