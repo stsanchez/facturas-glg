@@ -87,7 +87,7 @@ pydantic==1.9.0
 PyGetWindow==0.0.9
 pyHanko==0.18.1
 pyhanko-certvalidator==0.22.0
-PyJWT==2.8.0
+PyJWT==2.15.0
 pymongo==4.3.3
 PyMsgBox==1.0.9
 pyobjc==8.5
